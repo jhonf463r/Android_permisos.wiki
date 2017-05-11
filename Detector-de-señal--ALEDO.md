@@ -30,7 +30,7 @@ Nuestra Política de Privacidad puede cambiar de vez en cuando. No reduciremos s
 
 Acerca de nuestros permisos
 
-Detector de señal -ALEDO pide permisos de la cámara  para el uso de la cámara para tomar fotos y grabar vídeo para detectar y reconocer señales de transito.
+Detector de señal -ALEDO pide permisos de la CAMARA, READ_EXTERNAL_STORAG y  WRITE_EXTERNAL_STORAGE para el uso de la cámara y del almacenamiento sdcard para tomar fotos y grabar vídeo para detectar y reconocer señales de transito.
 
 Contáctenos
 
