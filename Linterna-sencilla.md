@@ -30,7 +30,7 @@ Nuestra Política de Privacidad puede cambiar de vez en cuando. No reduciremos s
 
 Acerca de nuestros permisos
 
-Cámara pide permisos de android.permission.CAMERA  para el uso del flash led que trae la cámara, también pide permisos de android.permission.INTERNET y android.permission.ACCESS_NETWORK_STATE para la publicidad integrada en la aplicación.
+Linterna sencilla  pide permisos de android.permission.CAMERA  para el uso del flash led que trae la cámara, también pide permisos de android.permission.INTERNET y android.permission.ACCESS_NETWORK_STATE para la publicidad integrada en la aplicación.
 
 Contáctenos
 
